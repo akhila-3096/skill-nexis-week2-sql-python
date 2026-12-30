@@ -1,0 +1,4 @@
+Category,orders,order_lines,quantity_sold,total_revenue,total_profit,avg_line_value,revenue_share_%
+Technology,8428,10141,35176,4744557.5,663778.73,467.86,37.53
+Furniture,8222,9860,34892,4110451.9,285082.73,416.88,32.51
+Office Supplies,19464,31289,108244,3787492.51,518595.83,121.05,29.96
